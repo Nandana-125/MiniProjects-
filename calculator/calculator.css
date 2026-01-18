@@ -1,0 +1,44 @@
+body {
+  background-color: black;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+.container {
+  width: 300px;
+  padding: 2px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+input {
+  width: 108%;
+  height: 50%;
+  font-size: 1.5rem;
+  text-align: right;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.numberGrid button {
+  aspect-ratio: 1 / 1;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.numberGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
